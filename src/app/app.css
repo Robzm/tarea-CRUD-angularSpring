@@ -1,0 +1,44 @@
+/* Contenedor general del navbar */
+.navbar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Barra de navegación */
+.navbar {
+  background-color: #222;
+  padding: 12px 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Enlaces */
+.navbar a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover */
+.navbar a:hover {
+  color: #00bcd4;
+  transform: translateY(-2px);
+}
+
+/* Enlace activo */
+.navbar a.active {
+  color: #fff;
+  border-bottom: 2px solid #00bcd4;
+}
+
+/* Ajuste visual */
+router-outlet {
+  margin-top: 30px;
+  display: block;
+  width: 100%;
+}
